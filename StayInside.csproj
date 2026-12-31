@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <Description>Idle workers wait beside the place where their next job will come up, or at their locker, instead of outside. Which job they do is still up to the game. Can be switched off.</Description>
+    <ModAudience>For the host or single player; co-op friends do not need it.</ModAudience>
+  </PropertyGroup>
+</Project>
